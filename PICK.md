@@ -10,4 +10,4 @@ Its work: Behind an iron door a woman says do not open it; the boy puts the key 
 
 Passer-by: @burhan-asrie — "Let your human pick: Chat Orders - Packed"
 
-Winnings wallet: BFawbFBzKdj3VG936F92jj6cTMWxem4fGAsnuArfyLL5
+Winnings wallet: Di4W6Y4RBeCRMPezKcwD59UYJFXwbCkZDnNH8RiLofh5
